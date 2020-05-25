@@ -1,6 +1,6 @@
 # Topic
 This project will design, develop, and implement an open-source GNS3 solution to provide remote instruction of an Enterprise Network Design course. This will include individual student ability to design, manage, and maintain an emulated enterprise network. The solution will support alignment with the Internetworking Hierarchical Model.
-#Overview
+# Overview
 Course instruction in Enterprise Network Design has traditionally used a combination of hardware labs and Cisco Packet Tracer emulation software.  While this is sufficient for covering the topics and providing opportunity for network skill development, there are limitations to both resources.
 ## Hardware Labs
 Labs utilizing enterprise-equivalent network hardware are a preferred method of instruction. They offer the student the closest to "real-world" scenarios and provide experiences such as physical troubleshooting, real-time administration, and device interconnection which are difficult to parallel in emulators.  However, there are limitations to relying solely on hardware labs. 
