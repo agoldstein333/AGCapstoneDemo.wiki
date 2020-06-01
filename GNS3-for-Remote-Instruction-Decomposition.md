@@ -3,7 +3,7 @@ This was created with MindMup for Google Drive and full map can be found at:
 [MindMap for GNS3 Remote Instruction Project](https://drive.google.com/file/d/1HQu9Jy9rN4IsvMits4PDpQKc91GKzo8u/view?usp=sharing)
 
 # Notes From MindMap
-# Architecture
+### Architecture
 
 ESXi versus Stand Alone
 
