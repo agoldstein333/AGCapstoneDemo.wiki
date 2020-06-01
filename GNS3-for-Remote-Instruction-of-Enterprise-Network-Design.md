@@ -13,3 +13,5 @@ Cisco Packet Tracer is a popular and easy to use network emulator. It is effecti
 * **Cisco Proprietary**: A significant limitation is that Packet Tracer only includes Cisco devices.  This prevents students from designing and configuring multi-vendor networks 
 * **Limited Device Selection**: Packet Tracer only includes a small subset of Cisco devices.  While these include a range of technologies (switches, routers, wireless, VOIP...), they are not updated regularly.  Many current Cisco platforms and device categories are not included
 * **Limited Configuration Options**: On many devices, Packet Tracer does not include the full range of configuration options.  As the tool is an emulator, it does not directly reflect interaction with an OS.
+# Topic Decomposition
+* [[GNS3 for Remote Instruction Decomposition]]
