@@ -12,6 +12,7 @@ This is a sample Wiki for capstone students and will be completed in-lieu of a t
 
 ## Capstone Documentation Resources
 > :bulb:  Here are some useful resources for creating online capstone documentation
+* [Github Markdown Reference](https://docs.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 * [Markdown Cheat Sheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [:guitar: Emoji Cheat Sheet](https://www.webfx.com/tools/emoji-cheat-sheet/)
 * [[Jekyll on PopOS]]
